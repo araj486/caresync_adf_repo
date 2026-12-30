@@ -1,0 +1,12 @@
+{
+	"name": "adf-caresync2410",
+	"properties": {
+		"globalParameters": {
+			"email_receipients": {
+				"type": "string",
+				"value": "arajgupta486@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
